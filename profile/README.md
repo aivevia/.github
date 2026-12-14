@@ -91,3 +91,9 @@ Gestione digitale HACCP, temperature, tracciabilità e sicurezza alimentare.
 
 © 2026 AIVEVIA
 
+
+## 📲 AIVEVIA – Official App Stores
+
+[![App Store](https://img.shields.io/badge/AIVEVIA-App%20Store-black?logo=apple)](https://apps.apple.com/it/developer/emmanuele-giordano/id6829680371)
+
+[![Google Play](https://img.shields.io/badge/AIVEVIA-Google%20Play-green?logo=googleplay)](https://play.google.com/store/apps/developer?id=EYJY)
