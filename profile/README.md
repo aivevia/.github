@@ -75,5 +75,19 @@ Gestione digitale HACCP, temperature, tracciabilità e sicurezza alimentare.
 - Digital Automation
 - Multilingual Software
 
+## 📱 Official AIVEVIA App Portfolio
+
+| Application | Category | Official Repository |
+|---|---|---|
+| 🎓 SimulaEsame | Education & Exams | [Discover](https://github.com/aivevia/simulaesame) |
+| 🌸 Petali | Flowers & Romantic Gifts | [Discover](https://github.com/aivevia/petali) |
+| 🐱 Gatto Giudice | AI & Entertainment | [Discover](https://github.com/aivevia/gatto-giudice) |
+| 🪪 Codice Fiscale Smart | Utilities | [Discover](https://github.com/aivevia/codice-fiscale-smart) |
+| 🍽️ HACCP Smart | Food Safety & Business | [Discover](https://github.com/aivevia/haccp-smart) |
+
+**Explore our applications and digital solutions.**
+
+🌐 [AIVEVIA Official Website](https://aivevia.com/)
+
 © 2026 AIVEVIA
 
